@@ -6,3 +6,8 @@ Kóði:
   
 ![1_1](https://user-images.githubusercontent.com/70374577/139683706-14748a15-6909-4e39-9bf9-c5f2415c8bb2.jpg)
 
+2. Fading LED  
+  
+Kóði: ![image](https://user-images.githubusercontent.com/70374577/140753772-b6a68f89-5222-433f-8574-5d2d3006e8f5.png)
+    
+
