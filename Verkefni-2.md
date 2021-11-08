@@ -16,7 +16,13 @@ Setup: allt er eins og í verkefni 1 nema að í staðin fyrir að vera tengdur 
 3. LED með takka:  
 Kóði: enginn kóði fyrir þennan hluta  
 setup:  
-![1_3](https://user-images.githubusercontent.com/70374577/140755752-548cad13-2913-4af5-9e96-ae57c3a429eb.jpg)
+![1_3](https://user-images.githubusercontent.com/70374577/140755752-548cad13-2913-4af5-9e96-ae57c3a429eb.jpg)  
+  
+4. Taka mynd:  
+  
+Kóði: raspistill -o Desktop/me.jpg  
+Mynd: ![me](https://user-images.githubusercontent.com/70374577/140757277-1d640ac6-1ac9-4f3d-b1b6-452f03621d2e.jpg)
+
   
 
 
