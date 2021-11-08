@@ -25,7 +25,8 @@ Mynd: ![me](https://user-images.githubusercontent.com/70374577/140757277-1d640ac
   
 5 og 6. Taka mynd með takka með python:  
   
-Kóði:  
+Kóði:  ![image](https://user-images.githubusercontent.com/70374577/140762067-2814d968-bf92-4204-89ac-c26f998989d3.png)
+
 Mynd: ![2021-11-08T14-26-48 236761](https://user-images.githubusercontent.com/70374577/140759685-dac95ddd-8652-45f9-b501-611b41a45bee.jpg)
 
 
