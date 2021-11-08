@@ -11,6 +11,10 @@ Kóði:
 Kóði: ![image](https://user-images.githubusercontent.com/70374577/140753772-b6a68f89-5222-433f-8574-5d2d3006e8f5.png)
     
   
-Setup: allt er eins og í verkefni 1 nema að í staðin fyrir að vera tengdur í pinna 17 erum við í pinna 12 sem að er PWM pinni
+Setup: allt er eins og í verkefni 1 nema að í staðin fyrir að vera tengdur í pinna 17 erum við í pinna 12 sem að er PWM pinni  
+  
+3. LED með takka:  
+![1_3](https://user-images.githubusercontent.com/70374577/140755752-548cad13-2913-4af5-9e96-ae57c3a429eb.jpg)
+  
 
 
