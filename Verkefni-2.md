@@ -28,6 +28,11 @@ Mynd: ![me](https://user-images.githubusercontent.com/70374577/140757277-1d640ac
 Kóði:  ![image](https://user-images.githubusercontent.com/70374577/140762067-2814d968-bf92-4204-89ac-c26f998989d3.png)
 
 Mynd: ![2021-11-08T14-26-48 236761](https://user-images.githubusercontent.com/70374577/140759685-dac95ddd-8652-45f9-b501-611b41a45bee.jpg)
+  
+  
+7. Motion sensor:  
+  
+Kóði: ![image](https://user-images.githubusercontent.com/70374577/140767178-bf5f8a39-592f-4174-8dd6-47a76db3f441.png)  
 
 
   
