@@ -21,3 +21,4 @@ Kóði:
   
 Mynd:  
   
+![20211124_112505](https://user-images.githubusercontent.com/70374577/143230071-9600120a-1c8d-416f-95cd-bdc80cc051eb.jpg)
