@@ -13,3 +13,11 @@ mynd:
   
 ![20211122_155629](https://user-images.githubusercontent.com/70374577/143222043-8922997a-dcfb-4b4b-8693-60ac4721524e.jpg)
 ![20211122_155633](https://user-images.githubusercontent.com/70374577/143222064-677dfae0-7105-4d8c-a265-442f2a088fa7.jpg)
+  
+****  
+Kóði:  
+![image](https://user-images.githubusercontent.com/70374577/143229910-99609174-d9d8-40ee-ba74-3f0424ff8a0a.png)
+  
+  
+Mynd:  
+  
